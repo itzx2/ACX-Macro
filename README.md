@@ -1,10 +1,10 @@
 # Itz's Macro for Anime Champions X
 
-A Windows x64 desktop macro for solo Marines and Curse City raids in Roblox. It follows wave routes, picks cards using your priority list, opens selected chests, and can retry a raid. The v1.1 app adds Smart routing for Marines stage and Boss starts, configurable Roaming, and a built-in route recorder. Discord reward notifications are optional.
+A Windows x64 desktop macro for solo Marines and Curse City raids in Roblox. It follows wave routes, picks cards using your priority list, opens selected chests, and can retry a raid. It includes Smart routing for Marines stage and Boss starts, configurable Roaming, and a built-in route recorder. Discord reward notifications are optional.
 
 ## Download and requirements
 
-Get the versioned `ACX-Macro-v…-win-x64.zip` from [GitHub Releases](https://github.com/itzx2/ACX-Macro/releases). Choose the ZIP listed under **Assets**.
+Get the Windows x64 ZIP from [GitHub Releases](https://github.com/itzx2/ACX-Macro/releases). Choose the ZIP listed under **Assets**.
 
 | Dependency | What you need |
 | --- | --- |
@@ -16,7 +16,7 @@ Get the versioned `ACX-Macro-v…-win-x64.zip` from [GitHub Releases](https://gi
 
 A separate AutoHotkey, .NET SDK, or Python installation is unnecessary. [Microsoft WebView2 Runtime download](https://developer.microsoft.com/microsoft-edge/webview2/#download-section)
 
-## Get started with v1.1
+## Get started
 
 1. Extract the entire ZIP and run **Start Macro.cmd** from the extracted folder.
 2. Open **Guides** and match the in-game settings, including turning off **My effects** and **Other players' effects**.
