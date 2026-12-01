@@ -24,7 +24,7 @@ A separate AutoHotkey, .NET SDK, or Python installation is unnecessary. [Microso
 4. For Curse City Smart routing, follow **Guides → Save Curse City Route Starts** before recording Wave 1 or Boss movement. Marines includes both references.
 5. Press **F2** to start, pause or resume, **F3** to stop and reset, **F4** to restart the app, and **F6** to record or finish a route draft. Keep the game visible for screen recognition.
 
-Use **Cards** to set priorities. Choose a **Route Source** for each map in **Main**. In **Recorder**, inspect the view-only Default Routes or create, record, and share a Custom Profile. **Routes** lists Default Routes and Roaming by map.
+Use **Cards** to set priorities. When the game shows **Vote for the party's card**, the macro submits your vote once and waits for the party to advance. Choose a **Route Source** for each map in **Main**. In **Recorder**, inspect the view-only Default Routes or create, record, and share a Custom Profile. **Routes** lists Default Routes and Roaming by map.
 
 To record routes for another raid, use **Add placeholder map** in the Recorder's Map library. Give it a name and choose 3 or 4 waves, because wave recognition reads the in-game counter as 1/3–3/3 or 1/4–4/4. Recorder and Routes then show only that map's waves. While nothing is running, you can change its wave count or delete it from the Map library. Deleting asks first and removes the map's Custom Profiles, Route Source and roaming. Marines (4 waves) and Curse City (3 waves) are built in and cannot be changed or deleted.
 
@@ -41,7 +41,7 @@ Marines ships with Route Starts for Smart routing. In **Settings**, save a Stage
 
 Without a saved reference, Smart routing is skipped and the Process Log gives the reason. If alignment times out after 30 seconds of active time during a raid, the Wave 1 or Boss route is skipped while Auto and outcome checks continue. Recording or testing a draft stops if alignment fails.
 
-The Default Pre-route holds W+Space for 10.5 seconds while A and D alternate every 0.75 seconds, then holds S for one second. Curse City also ships Default Routes for Wave 1–3 and the Boss. Create Custom Routes for those segments.
+The Default Pre-route plays the recorded spawn escape at Stages 1–3. See its inputs and timings in Recorder. Curse City also ships Default Routes for Wave 1–3 and the Boss. Create Custom Routes for those segments.
 
 ## Local files
 
