@@ -2,6 +2,8 @@
 
 A Windows x64 desktop macro for solo Marines and Curse City raids in Roblox. It follows wave routes, picks cards using your priority list, opens selected chests, and can retry a raid. It includes Smart routing, configurable Roaming, and a built-in route recorder. Discord reward notifications are optional.
 
+Our Discord Server: https://discord.gg/NJhzyCadzS
+
 ## Download and requirements
 
 Get the Windows x64 ZIP from [GitHub Releases](https://github.com/itzx2/ACX-Macro/releases). Choose the ZIP listed under **Assets**.
