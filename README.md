@@ -8,15 +8,8 @@ Our Discord Server: https://discord.gg/NJhzyCadzS
 
 Get the Windows x64 ZIP from [GitHub Releases](https://github.com/itzx2/ACX-Macro/releases). Choose the ZIP listed under **Assets**.
 
-| Dependency | What you need |
-| --- | --- |
-| Windows | A Windows x64 PC |
-| Roblox | Install the Roblox desktop client and sign in to play |
-| Microsoft Edge WebView2 Runtime | Use the installed runtime or download the Evergreen Runtime if it is missing |
-| .NET runtime, AutoHotkey, and OpenCV | The ZIP includes the self-contained .NET host, the compiled AutoHotkey engine and observer, and OpenCV for Smart routing |
-| App assets | Card artwork and recognition images, guides, Smart routing references, and third-party notices are included |
-
-A separate AutoHotkey, .NET SDK, or Python installation is unnecessary. [Microsoft WebView2 Runtime download](https://developer.microsoft.com/microsoft-edge/webview2/#download-section)
+- [Roblox desktop client](https://www.roblox.com/download). Install it if you don’t already play through the desktop app.
+- [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section). Install it only if it’s missing.
 
 ## Get started
 
