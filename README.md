@@ -16,14 +16,14 @@ Get the Windows x64 ZIP from [GitHub Releases](https://github.com/itzx2/ACX-Macr
 1. Extract the entire ZIP and run **Start Macro.cmd** from the extracted folder.
 2. Open **Guides** and match the in-game settings, including turning off **My effects** and **Other players' effects**.
 3. Select Marines or Curse City and a **Route Source** on Main. Start that solo raid and choose its Tier in Roblox, then choose **Attach Roblox** in the macro.
-4. For Curse City Smart routing, follow **Guides → Save Curse City Route Starts** before recording Wave 1 or Boss movement. Marines includes both references.
+4. Marines and Curse City include their Route Starts for Smart routing. To start Curse City routes from your own position, follow **Guides → Save Curse City Route Starts** before recording Wave 1 or Boss movement.
 5. Press **F2** to start, pause or resume, **F3** to stop and reset, **F4** to restart the app, and **F6** to record or finish a route draft. Keep the game visible for screen recognition.
 
 Use **Cards** to set priorities. When the game shows **Vote for the party's card**, the macro submits your vote once and waits for the party to advance. Choose a **Route Source** for each map in **Main**. In **Recorder**, inspect the view-only Default Routes or create, record, and share a Custom Profile. **Routes** lists Default Routes and Roaming by map.
 
 To record routes for another raid, use **Add placeholder map** in the Recorder's Map library. Give it a name and choose 3 or 4 waves, because wave recognition reads the in-game counter as 1/3–3/3 or 1/4–4/4. Recorder and Routes then show only that map's waves. While nothing is running, you can change its wave count or delete it from the Map library. Deleting asks first and removes the map's Custom Profiles, Route Source and roaming. Marines (4 waves) and Curse City (3 waves) are built in and cannot be changed or deleted.
 
-Marines ships with Route Starts for Smart routing. In **Settings**, save a Stages 1–3 Route Start and a Boss Route Start for Curse City. Its Default profile includes the spawn-escape Pre-route, Wave 1–3 routes, and a Boss route that plays without Smart routing. Auto and outcome checks continue for segments with no movement. See the release notes for current verification limits.
+Marines and Curse City ship with Route Starts for Smart routing. In **Settings**, you can save your own Curse City Stages 1–3 and Boss Route Starts to replace the included ones. Its Default profile includes the spawn-escape Pre-route, Wave 1–3 routes, and a Boss route that plays without Smart routing. Auto and outcome checks continue for segments with no movement. See the release notes for current verification limits.
 
 ## Curse City Route Starts and recording
 
