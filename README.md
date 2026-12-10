@@ -34,7 +34,7 @@ In **Recorder → Route Starts**, you can save your own Stages 1–3 and Boss Ro
 5. To record Wave 1, return to the numbered-stage spawn and press Record or F6. Camera preparation runs, followed by the resolved Pre-route, alignment to your saved Route Start, and a three-second countdown. Boss preparation uses the camera and alignment. Recording Pre-route uses the camera and countdown.
 6. F6 finishes the draft. Return to its matching start and use **Test route**, then **Save as active route**. Select the profile as **Route Source** on Main for raid playback. For later waves, start at the previous wave's fighting position.
 
-Without a saved reference, Smart routing is skipped and the Process Log gives the reason. If alignment times out after 30 seconds of active time during a raid, the Wave 1 or Boss route is skipped while Auto and outcome checks continue. Recording or testing a draft stops if alignment fails.
+Without a saved reference, Smart routing is skipped and the Process Log gives the reason. If alignment times out after 30 seconds of active time during a raid, the Wave 1 route still plays from where you stand and the Boss route is skipped while Auto and outcome checks continue. Recording or testing a draft stops if alignment fails.
 
 The Default Pre-route plays the recorded spawn escape at Stages 1–3. See its inputs and timings in Recorder. Curse City also ships Default Routes for Wave 1–3 and the Boss. Create Custom Routes for those segments.
 
