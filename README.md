@@ -1,6 +1,6 @@
 # Itz's Macro for Anime Champions X
 
-A Windows x64 desktop macro for solo Marines, Curse City and Fire Clan raids in Roblox. It follows wave routes, picks cards using your priority list, opens selected chests, and can retry a raid. It includes Smart routing, configurable Roaming, and a built-in route recorder. Discord reward notifications are optional.
+A Windows x64 desktop macro for solo Marines, Curse City, Fire Clan and Ant Hive raids in Roblox. It follows wave routes, picks cards using your priority list, opens selected chests, and can retry a raid. It includes Smart routing, configurable Roaming, and a built-in route recorder. Discord reward notifications are optional.
 
 Our Discord Server: https://discord.gg/NJhzyCadzS
 
@@ -15,15 +15,15 @@ Get the Windows x64 ZIP from [GitHub Releases](https://github.com/itzx2/ACX-Macr
 
 1. Extract the entire ZIP and run **Start Macro.cmd** from the extracted folder.
 2. Open **Guides** and match the in-game settings, including turning off **My effects** and **Other players' effects**.
-3. Select Marines, Curse City or Fire Clan and a **Route Source** on Main. Start that solo raid and choose its Tier in Roblox, then choose **Attach Roblox** in the macro.
-4. Marines, Curse City and Fire Clan include their Route Starts for Smart routing. To start Curse City routes from your own position, follow **Guides → Save Curse City Route Starts** before recording Wave 1 or Boss movement.
+3. Select Marines, Curse City, Fire Clan or Ant Hive and a **Route Source** on Main. Start that solo raid and choose its Tier in Roblox, then choose **Attach Roblox** in the macro.
+4. Marines, Curse City, Fire Clan and Ant Hive include their Route Starts for Smart routing. To start Curse City routes from your own position, follow **Guides → Save Curse City Route Starts** before recording Wave 1 or Boss movement.
 5. Press **F2** to start, pause or resume, **F3** to stop and reset, **F4** to restart the app, and **F6** to record or finish a route draft. Keep the game visible for screen recognition. Start during Wave 1 when possible. At Wave 2, the macro can catch up if it verifies the starting position for Wave 1 or Wave 2. Otherwise Auto and outcome checks continue while it waits for the next stage.
 
 Use **Cards** to set priorities. When the game shows **Vote for the party's card**, the macro submits your vote once and waits for the party to advance. Choose a **Route Source** for each map in **Main**. In **Recorder**, inspect the view-only Default Routes or create, record, and share a Custom Profile. **Routes** lists Default Routes and Roaming by map.
 
 To record routes for another raid, use **Add placeholder map** in the Recorder's Map library. Give it a name and choose 3 or 4 waves, because wave recognition reads the in-game counter as 1/3–3/3 or 1/4–4/4. Recorder and Routes then show only that map's waves. While nothing is running, you can change its wave count or delete it from the Map library. Deleting asks first and removes the map's Custom Profiles, Route Source and roaming. Marines (4 waves), Curse City (3 waves) and Fire Clan (3 waves) are built in and cannot be changed or deleted.
 
-In **Recorder → Route Starts**, you can save your own Stages 1–3 and Boss Route Starts for Curse City and Fire Clan. Curse City includes a spawn-escape Pre-route. Fire Clan uses Wave 1–3 and Boss routes from the supplied recording and starts without Pre-route movement.
+In **Recorder → Route Starts**, you can save your own Stages 1–3 and Boss Route Starts for Curse City, Fire Clan and Ant Hive. Curse City includes a spawn-escape Pre-route. Fire Clan and Ant Hive use Wave 1–3 and Boss routes from the supplied recordings and start without Pre-route movement.
 
 ## Curse City Route Starts and recording
 
